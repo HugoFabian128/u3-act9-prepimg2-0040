@@ -47,4 +47,6 @@
 ![alt text](image-19.png)
 ## Fusión de imágenes
 ![alt text](image-20.png)
+## terminal
+<img width="489" height="471" alt="image" src="https://github.com/user-attachments/assets/1ce2cd18-372d-4488-ad70-e2ebf9b9f377" />
 ## Hugo Fabian NC 0040
